@@ -5,6 +5,7 @@ module "jenkins_ec2" {
   instance_type = var.instance_type
   subnet_id     = var.subnet_id
   ingress_rules = var.ingress_rules
+  instance_name=var.instance_name
 }
 
 module "jenkins_ssh_key" {
